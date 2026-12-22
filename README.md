@@ -1,6 +1,6 @@
 
 <div align="center">
-  <h1>Olá! Eu sou Denilson Pereira 👋</h1>
+  <h1>Olá! Eu sou Denilson Pereira </h1>
   <h3>Analista de Suporte de TI | Sistemas Júnior | Desenvolvedor em formação</h3>
 
   <p>
@@ -48,16 +48,6 @@ Sistema de monitoramento de temperatura para geladeira de culturas em laboratór
 - Armazenamento e consulta de dados.
 - Registro offline de informações.
 - Sistema de alertas e monitoramento remoto.
-
-### 🛒 iFeira — Sistema de Gestão de Feiras
-Aplicação voltada ao gerenciamento de feiras e barracas.
-
-**Tecnologias:** React Native, Expo, TypeScript, NestJS e MongoDB.
-
-- Desenvolvimento de aplicação mobile.
-- Construção de serviços backend.
-- Integração entre frontend e APIs.
-- Persistência de dados em banco de dados.
 
 ---
 
