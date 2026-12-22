@@ -1,72 +1,111 @@
+
 <div align="center">
-  <h1>Olá, eu sou Denilson Pereira</h1>
-  <p>Desenvolvedor Full Stack • Backend • Sistemas Embarcados • Estudante de ADS no IFPE</p>
+  <h1>Olá! Eu sou Denilson Pereira 👋</h1>
+  <h3>Analista de Suporte de TI | Sistemas Júnior | Desenvolvedor em formação</h3>
+
+  <p>
+    Estudante de Análise e Desenvolvimento de Sistemas no IFPE
+  </p>
+
+  <a href="https://www.linkedin.com/in/denilson-da-silva-pereira/">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat&logo=linkedin" />
+  </a>
+  <a href="https://denilsonpereira.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfólio-Acessar-222222?style=flat&logo=githubpages" />
+  </a>
 </div>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou um desenvolvedor com experiência em **aplicações web**, **APIs REST**, **bancos de dados**, além de projetos envolvendo **ESP32**, sensores e sistemas embarcados.  
-Atualmente curso **Análise e Desenvolvimento de Sistemas (IFPE)** e busco oportunidades para aplicar minhas habilidades em projetos reais, com foco em:
+Sou profissional de Tecnologia da Informação, com experiência em suporte técnico, atendimento a usuários, análise de problemas e acompanhamento de sistemas em ambiente corporativo.
 
-- Arquitetura limpa e boas práticas  
-- Desenvolvimento backend com Java, Node.js e Python  
-- Integração com bancos de dados relacionais e NoSQL  
-- Projetos voltados para automação, IoT e monitoramento  
-- Desenvolvimento de interfaces funcionais e responsivas  
+Atualmente, trabalho na área de TI da BelloBella Indústria de Cosméticos, prestando suporte a usuários de diferentes setores, realizando diagnósticos de problemas, suporte remoto, configuração de computadores e apoio à infraestrutura de rede.
 
-Meu objetivo é evoluir continuamente e contribuir com soluções eficientes, escaláveis e de impacto.
+Sou estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Pernambuco (IFPE) e possuo formação técnica em Desenvolvimento de Sistemas.
+
+Também desenvolvo projetos acadêmicos e pessoais envolvendo aplicações web, APIs, bancos de dados e sistemas embarcados.
+
+### 🎯 Áreas de interesse
+- Suporte Técnico e Help Desk
+- Análise e Manutenção de Sistemas
+- Desenvolvimento Backend e Web
+- Banco de Dados e APIs REST
+- Sistemas Embarcados e Internet das Coisas (IoT)
 
 ---
 
-## Tecnologias
+## 🚀 Projetos em destaque
 
-### **Linguagens**
-<div>
-  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![NodeJS](https://img.shields.io/badge/NodeJS-188200?style=for-the-badge&logo=nodedotjs&logoColor=white)
+### 🌡️ Monitor de Temperatura IoT com ESP32
+Sistema de monitoramento de temperatura para geladeira de culturas em laboratório de microbiologia.
+
+**Tecnologias:** C, ESP32, PT100, MAX31865, MQTT, Node.js, Express e MongoDB.
+
+- Aquisição e monitoramento de temperatura.
+- Comunicação entre dispositivo e backend utilizando MQTT.
+- Armazenamento e consulta de dados.
+- Registro offline de informações.
+- Sistema de alertas e monitoramento remoto.
+
+### 🛒 iFeira — Sistema de Gestão de Feiras
+Aplicação voltada ao gerenciamento de feiras e barracas.
+
+**Tecnologias:** React Native, Expo, TypeScript, NestJS e MongoDB.
+
+- Desenvolvimento de aplicação mobile.
+- Construção de serviços backend.
+- Integração entre frontend e APIs.
+- Persistência de dados em banco de dados.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens de programação
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-</div>
+### Desenvolvimento e tecnologias
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### **Bancos de Dados**
-<div>
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+### Banco de dados
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-</div>
-
-### **Ferramentas e Plataformas**
-<div>
-
-![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)
+### Ferramentas e plataformas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-</div>
+### IoT e comunicação
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge)
 
 ---
 
-## Onde me encontrar
+## 📫 Contato
+
+- **LinkedIn:** https://www.linkedin.com/in/denilson-da-silva-pereira/
+- **Portfólio:** https://denilsonpereira.github.io/portfolio/
+- **GitHub:** https://github.com/DenilsonPereira
+- **E-mail:** denilsondasilva98@hotmail.com
+
+---
 
 <div align="center">
-  <a href="https://denilsonpereira.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/denilson-da-silva-pereira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:denilsondasilva98@hotmail.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"></a>
-  <a href="https://www.instagram.com/denilson_gunner/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <i>Aprendendo, desenvolvendo e evoluindo continuamente na área de Tecnologia da Informação.</i>
 </div>
-
----
